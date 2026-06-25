@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Marketing Goals Agent">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#cfd5d9"/>
+
+  <!-- Antennas -->
+  <g stroke="#3f4a5b" stroke-width="14" stroke-linecap="round">
+    <line x1="160" y1="78" x2="120" y2="44"/>
+    <line x1="352" y1="78" x2="392" y2="44"/>
+  </g>
+  <circle cx="118" cy="42" r="14" fill="#3f4a5b"/>
+  <circle cx="394" cy="42" r="14" fill="#3f4a5b"/>
+
+  <!-- Top crown notch on helmet -->
+  <path d="M196 74 Q 256 56 316 74 L 316 102 L 196 102 Z" fill="#dde2e8"/>
+
+  <!-- Side ear caps (dark navy) -->
+  <ellipse cx="84" cy="240" rx="34" ry="58" fill="#1f2a4a"/>
+  <ellipse cx="428" cy="240" rx="34" ry="58" fill="#1f2a4a"/>
+  <circle cx="84" cy="240" r="10" fill="#cfd5d9"/>
+  <circle cx="428" cy="240" r="10" fill="#cfd5d9"/>
+
+  <!-- Helmet shell -->
+  <ellipse cx="256" cy="248" rx="170" ry="172" fill="#eef1f4"/>
+  <!-- Subtle inner shadow -->
+  <ellipse cx="256" cy="252" rx="162" ry="164" fill="none" stroke="#d6dbe1" stroke-width="2" opacity="0.6"/>
+
+  <!-- Visor (rounded rect) -->
+  <ellipse cx="256" cy="256" rx="128" ry="128" fill="#7ec5ed"/>
+  <!-- Hair tuft visible behind visor -->
+  <path d="M150 222
+           Q 180 158 240 178
+           Q 254 142 296 168
+           Q 326 152 354 196
+           Q 372 226 366 256
+           L 366 286
+           Q 318 244 280 258
+           Q 252 232 218 252
+           Q 184 240 154 268
+           Q 142 246 150 222 Z"
+        fill="#1e90d8"/>
+
+  <!-- Sunglasses (single bar) -->
+  <g fill="#0f1318">
+    <!-- Bridge -->
+    <rect x="136" y="262" width="240" height="14" rx="6"/>
+    <!-- Left lens -->
+    <rect x="136" y="244" width="100" height="56" rx="14"/>
+    <!-- Right lens -->
+    <rect x="276" y="244" width="100" height="56" rx="14"/>
+  </g>
+  <!-- Lens reflections -->
+  <rect x="148" y="252" width="22" height="10" rx="4" fill="#3a4150" opacity="0.85"/>
+  <rect x="288" y="252" width="22" height="10" rx="4" fill="#3a4150" opacity="0.85"/>
+
+  <!-- Body collar (peeking from bottom) -->
+  <rect x="196" y="448" width="120" height="42" rx="14" fill="#dde2e8"/>
+  <!-- Inner body button hint -->
+  <circle cx="256" cy="492" r="22" fill="#1f2a4a"/>
+</svg>

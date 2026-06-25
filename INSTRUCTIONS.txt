@@ -1,0 +1,28 @@
+Slack + Marketing Cloud — demo estática
+=========================================
+
+Abre index.html en el navegador.
+
+Uso
+---
+- **Cualquier tecla** (salvo atajos con Ctrl/Meta/Alt, Tab y Escape) escribe y envía el **siguiente mensaje guion**. Así reduces errores al teclear: la demo te lleva paso a paso.
+- También puedes escribir en el compositor y pulsar **Enter** (o **Send**) como en Slack.
+
+Flujo guion (en orden, basta con pulsar una tecla en cada paso)
+---------------------------------------------------------------
+1. **Pendientes** — Pide las peticiones: “muéstrame las peticiones pendientes”.
+2. **Brief** — Haz clic en la fila *CS-44118 · Summer Premium Experiences 2026* (queda resaltada) y abre el PDF desde el chip de la columna Brief. **Escape** cierra la vista previa.
+3. **Generar campaña** — “Genera una campaña en Marketing Cloud a partir de este brief”. La campaña se crea en estado **Borrador · pendiente de aprobación**.
+4. **Aprobación** — Pulsa el botón **Aprobar campaña** del mensaje del bot. Salesforce registra la aprobación.
+5. **Activación** — Pulsa el botón **Activar campaña**. La campaña arranca en Email + SMS + Push.
+6. **Performance (día 5)** — “¿Cómo va la campaña?”. Push y SMS van por encima del objetivo, Email por debajo.
+7. **Creatividades** — “El email está flojo, sugiéreme alternativas creativas”. Salen dos opciones con mockup visual: **A · Aspiracional** y **B · Urgencia**.
+8. **Versión 2** — Pulsa **Crear v2 con esta · Aspiracional** o **· Urgencia** en la opción que prefieras. La otra tarjeta queda atenuada y la elegida marcada en verde.
+9. **Re-check email** — “¿Cómo va ahora el nuevo email?”. Métricas v2 muy por encima del goal y de la v1.
+10. **Resumen final** — “Dame un resumen final de la campaña”. Wrap-up con duración, alcance, reservas, ingresos, RevPAR y NPS.
+
+Notas
+-----
+- El enlace **Ver campaña en Salesforce** abre la URL real configurada en `data.js`.
+- Los casos de la tabla son ficticios.
+- **Escape** cierra la vista previa del PDF.
